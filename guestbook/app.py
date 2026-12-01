@@ -12,7 +12,7 @@ app = Flask(__name__)
 # ---------------------------------------------------------------
 # 설정 (환경변수로 주입)
 # ---------------------------------------------------------------
-APP_TITLE = os.environ.get("APP_TITLE", "DevOps 방명록")
+APP_TITLE = os.environ.get("APP_TITLE", "202344042 김명석 ")
 THEME_COLOR = os.environ.get("THEME_COLOR", "#DC143C")
 PORT = int(os.environ.get("PORT", 5000))
 
