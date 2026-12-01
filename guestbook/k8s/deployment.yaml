@@ -25,6 +25,12 @@ spec:
                 name: guestbook-config
             - secretRef:
                 name: guestbook-secret
+          livenessProbe:
+            httpGet:
+              path: /wrong-health
+              port: 5000
+            initialDelaySeconds: 5
+            periodSeconds: 5
           resources:
             requests:
               memory: "64Mi"
