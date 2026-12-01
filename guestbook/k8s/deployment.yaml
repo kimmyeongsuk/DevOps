@@ -27,7 +27,7 @@ spec:
                 name: guestbook-secret
           livenessProbe:
             httpGet:
-              path: /wrong-health
+              path: /healthz
               port: 5000
             initialDelaySeconds: 5
             periodSeconds: 5
