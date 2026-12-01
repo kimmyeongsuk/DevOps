@@ -18,9 +18,9 @@ spec:
           ports:
             - containerPort: 5000
           env:
-          - name: REDIS_PORT
-            value: "6379"
-        envFrom:
+            - name: REDIS_PORT
+              value: "6379"
+          envFrom:
             - configMapRef:
                 name: guestbook-config
             - secretRef:
