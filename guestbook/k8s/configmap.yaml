@@ -3,7 +3,5 @@ kind: ConfigMap
 metadata:
   name: guestbook-config
 data:
-  APP_TITLE: "202344042 김명석 방명록"
-  THEME_COLOR: "#16a34a"
-  REDIS_HOST: "redis"
-  REDIS_PORT: "6379"
+  APP_TITLE: "202344042 방명록 v2"
+  THEME_COLOR: "#0d9488"
