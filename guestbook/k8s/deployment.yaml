@@ -17,7 +17,10 @@ spec:
           image: ghcr.io/kimmyeongsuk/guestbook:fb6ffda
           ports:
             - containerPort: 5000
-          envFrom:
+          env:
+          - name: REDIS_PORT
+            value: "6379"
+        envFrom:
             - configMapRef:
                 name: guestbook-config
             - secretRef:
