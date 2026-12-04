@@ -22,6 +22,8 @@
 | **누가 손으로 수정 시** | 별도의 변경 감지 및 복구 체계 필요 | 자동 감지 후 원래 상태로 되돌림 (`selfHeal`) |
 | **되돌리기 (Rollback)** | 이전 파이프라인 재실행 또는 `rollout undo` | `git revert`로 간단하게 복구[cite: 34, 35, 36] |
 
+<img width="1088" height="522" alt="스크린샷 2026-12-04 144950" src="https://github.com/user-attachments/assets/d028e317-6cbb-4d3b-b1a0-9b97488aed31" />
+
 ### 1.3 Argo CD 설치 및 접속
 ```bash
 # [터미널 1] 클러스터 및 기본 앱 실행
@@ -41,5 +43,5 @@ kubectl port-forward svc/argocd-server -n argocd 8443:443
 # [터미널 4] 초기 admin 비밀번호 확인
 kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d; echo
 
-<img width="1088" height="522" alt="image" src="https://github.com/user-attachments/assets/ad873bf1-db1e-41d1-9da9-13d68a1ab0e4" />
+
 
