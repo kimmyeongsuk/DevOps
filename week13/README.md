@@ -40,3 +40,6 @@ kubectl port-forward svc/argocd-server -n argocd 8443:443
 
 # [터미널 4] 초기 admin 비밀번호 확인
 kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d; echo
+
+<img width="1088" height="522" alt="image" src="https://github.com/user-attachments/assets/ad873bf1-db1e-41d1-9da9-13d68a1ab0e4" />
+
